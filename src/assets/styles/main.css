@@ -1,0 +1,144 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-bg: #F8F7F0;
+  --color-surface: #FFFFFF;
+  --color-primary: #A9C7DF;
+  --color-primary-strong: #2C5678;
+  --color-secondary: #C7DCCB;
+  --color-secondary-strong: #2C593B;
+  --color-accent: #F2D6B3;
+  --color-soft-yellow: #F5E9B8;
+  --color-soft-pink: #EBCFD0;
+  --color-text-primary: #354454;
+  --color-text-secondary: #526071;
+  --color-border: #718096;
+  --color-border-soft: #DCE3EA;
+}
+
+html.theme-high-contrast {
+  --color-bg: #FFFDF5;
+  --color-surface: #FFFFFF;
+  --color-primary: #CCE2F4;
+  --color-primary-strong: #18426B;
+  --color-secondary: #C3E3CB;
+  --color-secondary-strong: #184A2C;
+  --color-accent: #F7D39C;
+  --color-soft-yellow: #FCE68A;
+  --color-soft-pink: #F5BEC1;
+  --color-text-primary: #141B24;
+  --color-text-secondary: #222C3A;
+  --color-border: #141B24;
+  --color-border-soft: #354454;
+}
+
+html {
+  font-size: 17px;
+  scroll-behavior: smooth;
+}
+
+html.text-scale-small {
+  font-size: 15px;
+}
+
+html.text-scale-medium {
+  font-size: 17px;
+}
+
+html.text-scale-large {
+  font-size: 20px;
+}
+
+body {
+  margin: 0;
+  font-family: 'Nunito', 'Quicksand', 'Segoe UI', system-ui, sans-serif;
+  background-color: var(--color-bg);
+  color: var(--color-text-primary);
+  line-height: 1.6;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Pointer cursor base layer (R-39) */
+a[href],
+button,
+summary,
+select,
+label[for],
+label:has(> input[type='checkbox'], > input[type='radio']),
+[role='button'],
+[role='link'],
+[role='tab'],
+[role='switch'] {
+  cursor: pointer;
+}
+
+:disabled,
+[aria-disabled='true'] {
+  cursor: not-allowed;
+}
+
+/* Clear, high-contrast keyboard focus ring (R-32) */
+:focus-visible {
+  outline: 3px solid var(--color-text-primary);
+  outline-offset: 3px;
+}
+
+/* Skip link for keyboard navigation */
+.skip-link {
+  position: absolute;
+  top: -100px;
+  left: 1rem;
+  z-index: 100;
+  background-color: var(--color-text-primary);
+  color: #FFFFFF;
+  padding: 0.75rem 1.25rem;
+  border-radius: 0.75rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.skip-link:focus {
+  top: 1rem;
+}
+
+/* Reduced motion enforcement */
+html.reduced-motion *,
+html.reduced-motion *::before,
+html.reduced-motion *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.01ms !important;
+  scroll-behavior: auto !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Classroom card helper */
+.classroom-card {
+  background-color: var(--color-surface);
+  border: 2px solid var(--color-border-soft);
+  border-radius: 1rem;
+}
+
+html.theme-high-contrast .classroom-card {
+  border-width: 2.5px;
+  border-color: var(--color-border);
+}
+
+/* Safe touch target minimum 44x44px */
+.touch-target {
+  min-width: 44px;
+  min-height: 44px;
+}

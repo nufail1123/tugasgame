@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" width="480" height="300" fill="none">
+  <!-- School Hallway & Sink Area -->
+  <rect width="480" height="300" rx="20" fill="#FFFDF7"/>
+  <rect x="0" y="232" width="480" height="68" fill="#F2D6B3" fill-opacity="0.4"/>
+  <line x1="0" y1="232" x2="480" y2="232" stroke="#D5C4AE" stroke-width="2"/>
+
+  <!-- Wall Tiles behind Sink -->
+  <rect x="30" y="76" width="128" height="106" rx="12" fill="#E6F1F8" stroke="#A9C7DF" stroke-width="2.5"/>
+  <!-- Mirror -->
+  <rect x="58" y="42" width="72" height="58" rx="10" fill="#FFFFFF" stroke="#354454" stroke-width="2.5"/>
+  <line x1="72" y1="54" x2="86" y2="68" stroke="#A9C7DF" stroke-width="3" stroke-linecap="round"/>
+  <!-- Sink & Faucet -->
+  <path d="M72 136V122C72 114 82 110 88 116" stroke="#354454" stroke-width="4" stroke-linecap="round"/>
+  <rect x="46" y="142" width="96" height="24" rx="8" fill="#FFFFFF" stroke="#354454" stroke-width="2.8"/>
+  <rect x="82" y="166" width="24" height="66" fill="#D9E2EC" stroke="#354454" stroke-width="2.5"/>
+
+  <!-- Friend 1 (at sink, washing hands) -->
+  <rect x="134" y="182" width="38" height="44" rx="10" fill="#C7DCCB" stroke="#354454" stroke-width="2.5"/>
+  <rect x="138" y="226" width="12" height="24" rx="5" fill="#354454"/>
+  <rect x="156" y="226" width="12" height="24" rx="5" fill="#354454"/>
+  <circle cx="153" cy="154" r="24" fill="#F2C9A5" stroke="#354454" stroke-width="2.5"/>
+  <path d="M129 150C129 134 142 126 154 126C167 126 177 136 177 150C168 142 140 142 129 150Z" fill="#354454"/>
+  <circle cx="145" cy="154" r="2.5" fill="#354454"/>
+  <path d="M142 163C146 167 152 167 156 163" stroke="#354454" stroke-width="2.2" stroke-linecap="round"/>
+
+  <!-- Friend 2 (waiting in line) -->
+  <rect x="218" y="182" width="40" height="44" rx="10" fill="#EBCFD0" stroke="#354454" stroke-width="2.5"/>
+  <rect x="223" y="226" width="12" height="24" rx="5" fill="#354454"/>
+  <rect x="241" y="226" width="12" height="24" rx="5" fill="#354454"/>
+  <circle cx="238" cy="152" r="24" fill="#F2C9A5" stroke="#354454" stroke-width="2.5"/>
+  <path d="M214 148C214 132 227 124 238 124C250 124 262 134 262 148C252 140 225 140 214 148Z" fill="#5D4638"/>
+  <circle cx="229" cy="152" r="2.5" fill="#354454"/>
+  <circle cx="245" cy="152" r="2.5" fill="#354454"/>
+  <path d="M232 162C236 165 241 165 245 162" stroke="#354454" stroke-width="2.2" stroke-linecap="round"/>
+
+  <!-- Bima (looking at sink with thought bubble of clean hands/apple) -->
+  <ellipse cx="350" cy="256" rx="30" ry="7" fill="#354454" fill-opacity="0.1"/>
+  <rect x="332" y="220" width="13" height="32" rx="5" fill="#354454"/>
+  <rect x="355" y="220" width="13" height="32" rx="5" fill="#354454"/>
+  <rect x="326" y="174" width="48" height="48" rx="13" fill="#A9C7DF" stroke="#354454" stroke-width="2.5"/>
+  <circle cx="350" cy="144" r="26" fill="#F2C9A5" stroke="#354454" stroke-width="2.5"/>
+  <path d="M324 140C324 123 338 114 351 114C365 114 376 124 376 140C368 132 334 132 324 140Z" fill="#4A3B32" stroke="#354454" stroke-width="2"/>
+  <circle cx="340" cy="144" r="2.8" fill="#354454"/>
+  <circle cx="358" cy="144" r="2.8" fill="#354454"/>
+  <path d="M343 155C347 158 353 158 357 155" stroke="#354454" stroke-width="2.2" stroke-linecap="round"/>
+
+  <!-- Thought Bubble (lunch box / soap) -->
+  <circle cx="384" cy="108" r="5" fill="#FFFFFF" stroke="#354454" stroke-width="2"/>
+  <circle cx="398" cy="94" r="7" fill="#FFFFFF" stroke="#354454" stroke-width="2"/>
+  <rect x="382" y="34" width="76" height="48" rx="18" fill="#FFFFFF" stroke="#354454" stroke-width="2.5"/>
+  <!-- Water drop icon inside thought bubble -->
+  <path d="M406 46C406 46 396 58 396 64C396 69.5 400.5 74 406 74C411.5 74 416 69.5 416 64C416 58 406 46 406 46Z" fill="#A9C7DF" stroke="#354454" stroke-width="2"/>
+  <!-- Lunchbox icon inside thought bubble -->
+  <rect x="424" y="54" width="22" height="16" rx="4" fill="#F5E9B8" stroke="#354454" stroke-width="2"/>
+</svg>

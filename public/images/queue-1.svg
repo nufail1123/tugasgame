@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 140" width="180" height="140" fill="none">
+  <rect width="180" height="140" rx="16" fill="#F8F7F0"/>
+  <line x1="16" y1="120" x2="164" y2="120" stroke="#D5C4AE" stroke-width="2" stroke-linecap="round"/>
+  <!-- Friend in front -->
+  <rect x="44" y="68" width="32" height="36" rx="8" fill="#C7DCCB" stroke="#354454" stroke-width="2.2"/>
+  <rect x="48" y="104" width="10" height="16" rx="4" fill="#354454"/>
+  <rect x="62" y="104" width="10" height="16" rx="4" fill="#354454"/>
+  <circle cx="60" cy="46" r="18" fill="#F2C9A5" stroke="#354454" stroke-width="2.2"/>
+  <path d="M42 42C42 30 51 24 60 24C69 24 78 32 78 42C70 36 50 36 42 42Z" fill="#5D4638"/>
+  <!-- Bima standing neatly behind -->
+  <rect x="104" y="68" width="32" height="36" rx="8" fill="#A9C7DF" stroke="#354454" stroke-width="2.2"/>
+  <rect x="108" y="104" width="10" height="16" rx="4" fill="#354454"/>
+  <rect x="122" y="104" width="10" height="16" rx="4" fill="#354454"/>
+  <circle cx="120" cy="46" r="18" fill="#F2C9A5" stroke="#354454" stroke-width="2.2"/>
+  <path d="M102 42C102 30 111 24 120 24C129 24 138 32 138 42C130 36 110 36 102 42Z" fill="#4A3B32"/>
+  <circle cx="113" cy="46" r="2" fill="#354454"/>
+  <circle cx="125" cy="46" r="2" fill="#354454"/>
+  <path d="M114 54C118 57 122 57 126 54" stroke="#354454" stroke-width="2" stroke-linecap="round"/>
+</svg>

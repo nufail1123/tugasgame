@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 140" width="180" height="140" fill="none">
+  <rect width="180" height="140" rx="16" fill="#F8F7F0"/>
+  <line x1="16" y1="120" x2="164" y2="120" stroke="#DDD1A0" stroke-width="2" stroke-linecap="round"/>
+  <!-- Sink -->
+  <path d="M46 72V62C46 56 54 54 58 59" stroke="#354454" stroke-width="3" stroke-linecap="round"/>
+  <rect x="24" y="78" width="52" height="14" rx="6" fill="#FFFFFF" stroke="#354454" stroke-width="2.2"/>
+  <rect x="44" y="92" width="12" height="28" fill="#D9E2EC" stroke="#354454" stroke-width="2"/>
+  <!-- Bima stepping forward happily -->
+  <rect x="102" y="66" width="38" height="38" rx="10" fill="#A9C7DF" stroke="#354454" stroke-width="2.2"/>
+  <rect x="106" y="104" width="10" height="16" rx="4" fill="#354454"/>
+  <rect x="124" y="104" width="10" height="16" rx="4" fill="#354454"/>
+  <path d="M104 76L80 74" stroke="#F2C9A5" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="121" cy="42" r="20" fill="#F2C9A5" stroke="#354454" stroke-width="2.2"/>
+  <path d="M101 38C101 25 111 19 121 19C131 19 141 27 141 38C132 32 110 32 101 38Z" fill="#4A3B32"/>
+  <circle cx="114" cy="42" r="2.2" fill="#354454"/>
+  <circle cx="126" cy="42" r="2.2" fill="#354454"/>
+  <path d="M113 49C117 54 123 54 127 49" stroke="#354454" stroke-width="2.2" stroke-linecap="round"/>
+  <!-- Forward Arrow -->
+  <path d="M150 86H136M142 80L136 86L142 92" stroke="#354454" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

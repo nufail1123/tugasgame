@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" width="480" height="300" fill="none">
+  <rect width="480" height="300" rx="20" fill="#FFFDF7"/>
+  <rect x="0" y="232" width="480" height="68" fill="#F5E9B8" fill-opacity="0.4"/>
+  <line x1="0" y1="232" x2="480" y2="232" stroke="#DDD1A0" stroke-width="2"/>
+
+  <!-- Sink Area -->
+  <rect x="86" y="72" width="136" height="114" rx="14" fill="#E6F1F8" stroke="#A9C7DF" stroke-width="2.5"/>
+  <!-- Mirror -->
+  <rect x="118" y="34" width="74" height="54" rx="10" fill="#FFFFFF" stroke="#354454" stroke-width="2.5"/>
+  <!-- Faucet & Running Water -->
+  <path d="M150 132V116C150 106 164 102 170 110" stroke="#354454" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M170 116V138" stroke="#7FB3D5" stroke-width="4" stroke-linecap="round"/>
+  <!-- Soap Bubbles -->
+  <circle cx="164" cy="140" r="6" fill="#FFFFFF" stroke="#A9C7DF" stroke-width="2"/>
+  <circle cx="178" cy="134" r="5" fill="#FFFFFF" stroke="#A9C7DF" stroke-width="2"/>
+  <circle cx="154" cy="128" r="4" fill="#FFFFFF" stroke="#A9C7DF" stroke-width="2"/>
+  <!-- Sink Basin -->
+  <rect x="102" y="146" width="104" height="24" rx="9" fill="#FFFFFF" stroke="#354454" stroke-width="2.8"/>
+  <rect x="142" y="170" width="24" height="62" fill="#D9E2EC" stroke="#354454" stroke-width="2.5"/>
+
+  <!-- Bima happily washing hands at the sink -->
+  <ellipse cx="238" cy="256" rx="34" ry="7" fill="#354454" fill-opacity="0.1"/>
+  <rect x="220" y="218" width="14" height="34" rx="5" fill="#354454"/>
+  <rect x="244" y="218" width="14" height="34" rx="5" fill="#354454"/>
+  <rect x="214" y="170" width="50" height="52" rx="14" fill="#A9C7DF" stroke="#354454" stroke-width="2.5"/>
+  <!-- Arms reaching forward to sink -->
+  <path d="M218 184L180 148" stroke="#F2C9A5" stroke-width="12" stroke-linecap="round"/>
+  <path d="M218 184L180 148" stroke="#354454" stroke-width="2.2" stroke-linecap="round"/>
+  <circle cx="176" cy="146" r="7" fill="#F2C9A5" stroke="#354454" stroke-width="2"/>
+
+  <circle cx="239" cy="138" r="28" fill="#F2C9A5" stroke="#354454" stroke-width="2.8"/>
+  <path d="M211 134C211 116 226 106 240 106C255 106 267 118 267 134C258 126 222 126 211 134Z" fill="#4A3B32" stroke="#354454" stroke-width="2.2"/>
+  <circle cx="228" cy="138" r="3" fill="#354454"/>
+  <circle cx="246" cy="138" r="3" fill="#354454"/>
+  <circle cx="221" cy="146" r="4" fill="#EBCFD0"/>
+  <circle cx="253" cy="146" r="4" fill="#EBCFD0"/>
+  <!-- Big happy smile -->
+  <path d="M229 148C234 155 244 155 249 148" stroke="#354454" stroke-width="2.8" stroke-linecap="round"/>
+
+  <!-- Happy Sign -->
+  <rect x="322" y="76" width="112" height="48" rx="14" fill="#F5E9B8" stroke="#354454" stroke-width="2.2"/>
+  <text x="378" y="105" text-anchor="middle" font-family="Nunito, sans-serif" font-size="14" font-weight="700" fill="#354454">Giliran Bima!</text>
+</svg>

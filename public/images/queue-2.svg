@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 140" width="180" height="140" fill="none">
+  <rect width="180" height="140" rx="16" fill="#F8F7F0"/>
+  <line x1="16" y1="120" x2="164" y2="120" stroke="#B6CBB9" stroke-width="2" stroke-linecap="round"/>
+  <!-- Calm spot -->
+  <ellipse cx="90" cy="120" rx="34" ry="5" fill="#C7DCCB"/>
+  <!-- Bima standing calmly -->
+  <rect x="70" y="66" width="40" height="38" rx="10" fill="#A9C7DF" stroke="#354454" stroke-width="2.2"/>
+  <rect x="75" y="104" width="11" height="16" rx="4" fill="#354454"/>
+  <rect x="94" y="104" width="11" height="16" rx="4" fill="#354454"/>
+  <path d="M70 76L63 96" stroke="#F2C9A5" stroke-width="8" stroke-linecap="round"/>
+  <path d="M110 76L117 96" stroke="#F2C9A5" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="90" cy="42" r="20" fill="#F2C9A5" stroke="#354454" stroke-width="2.2"/>
+  <path d="M70 38C70 25 80 19 90 19C100 19 110 27 110 38C101 32 79 32 70 38Z" fill="#4A3B32"/>
+  <circle cx="83" cy="42" r="2.2" fill="#354454"/>
+  <circle cx="97" cy="42" r="2.2" fill="#354454"/>
+  <path d="M84 50C88 53 92 53 96 50" stroke="#354454" stroke-width="2" stroke-linecap="round"/>
+  <!-- Calm Leaf Accent -->
+  <ellipse cx="142" cy="34" rx="12" ry="7" transform="rotate(-25 142 34)" fill="#C7DCCB" stroke="#354454" stroke-width="1.8"/>
+</svg>
