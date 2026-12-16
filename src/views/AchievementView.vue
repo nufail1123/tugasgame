@@ -1,7 +1,7 @@
 <template>
-  <AchievementPage />
+  <StickerRoom />
 </template>
 
 <script setup>
-import AchievementPage from '@/components/shared/AchievementPage.vue'
+import StickerRoom from '@/components/game/StickerRoom.vue'
 </script>

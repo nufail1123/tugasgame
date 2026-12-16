@@ -11,23 +11,24 @@ export default {
       },
       colors: {
         school: {
-          bg: 'var(--color-bg)',
-          surface: 'var(--color-surface)',
-          primary: 'var(--color-primary)',
-          'primary-strong': 'var(--color-primary-strong)',
-          secondary: 'var(--color-secondary)',
-          'secondary-strong': 'var(--color-secondary-strong)',
-          accent: 'var(--color-accent)',
-          yellow: 'var(--color-soft-yellow)',
-          pink: 'var(--color-soft-pink)',
-          ink: 'var(--color-text-primary)',
-          muted: 'var(--color-text-secondary)',
-          border: 'var(--color-border)'
+          bg: 'rgb(var(--color-bg) / <alpha-value>)',
+          surface: 'rgb(var(--color-surface) / <alpha-value>)',
+          primary: 'rgb(var(--color-primary) / <alpha-value>)',
+          'primary-strong': 'rgb(var(--color-primary-strong) / <alpha-value>)',
+          secondary: 'rgb(var(--color-secondary) / <alpha-value>)',
+          'secondary-strong': 'rgb(var(--color-secondary-strong) / <alpha-value>)',
+          accent: 'rgb(var(--color-accent) / <alpha-value>)',
+          yellow: 'rgb(var(--color-soft-yellow) / <alpha-value>)',
+          pink: 'rgb(var(--color-soft-pink) / <alpha-value>)',
+          lavender: 'rgb(var(--color-soft-lavender) / <alpha-value>)',
+          ink: 'rgb(var(--color-text-primary) / <alpha-value>)',
+          muted: 'rgb(var(--color-text-secondary) / <alpha-value>)',
+          border: 'rgb(var(--color-border) / <alpha-value>)'
         }
       },
       borderRadius: {
-        card: '1rem',
-        control: '0.75rem'
+        card: '1.25rem',
+        control: '0.875rem'
       }
     }
   },

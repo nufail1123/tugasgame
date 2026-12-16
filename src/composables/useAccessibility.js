@@ -1,15 +1,15 @@
 import { computed, ref, watch } from 'vue'
-import { useProgress } from './useProgress'
+import { useGameProgress } from './useGameProgress'
 
 const isPanelOpen = ref(false)
 let watcherInitialized = false
 
 /**
  * Mengelola preferensi aksesibilitas khusus siswa ASD & ADHD:
- * ukuran teks, Mode Fokus, mode warna kontras tinggi, pengurangan animasi, dan navigasi sederhana.
+ * ukuran teks, Mode Fokus, mode warna kontras tinggi, pengurangan animasi, navigasi sederhana, dan suara.
  */
 export function useAccessibility() {
-  const { appState } = useProgress()
+  const { appState } = useGameProgress()
   const settings = computed(() => appState.value.settings)
 
   function applyDocumentClasses() {
@@ -76,6 +76,10 @@ export function useAccessibility() {
     appState.value.settings.simpleNav = !appState.value.settings.simpleNav
   }
 
+  function toggleSoundMuted() {
+    appState.value.settings.soundMuted = !appState.value.settings.soundMuted
+  }
+
   return {
     settings,
     isPanelOpen,
@@ -87,6 +91,7 @@ export function useAccessibility() {
     toggleFocusMode,
     toggleReducedMotion,
     toggleSimpleNav,
+    toggleSoundMuted,
     applyDocumentClasses
   }
 }

@@ -1,7 +1,7 @@
 <template>
-  <QueueGame />
+  <QueueGameScene />
 </template>
 
 <script setup>
-import QueueGame from '@/components/game/QueueGame.vue'
+import QueueGameScene from '@/components/queue/QueueGameScene.vue'
 </script>

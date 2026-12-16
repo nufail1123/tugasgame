@@ -1,7 +1,7 @@
 <template>
-  <EmotionBoard />
+  <EmotionGardenScene />
 </template>
 
 <script setup>
-import EmotionBoard from '@/components/emotion/EmotionBoard.vue'
+import EmotionGardenScene from '@/components/emotion/EmotionGardenScene.vue'
 </script>

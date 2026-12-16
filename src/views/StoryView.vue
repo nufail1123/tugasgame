@@ -1,7 +1,7 @@
 <template>
-  <StoryBook />
+  <StorybookScene />
 </template>
 
 <script setup>
-import StoryBook from '@/components/story/StoryBook.vue'
+import StorybookScene from '@/components/story/StorybookScene.vue'
 </script>

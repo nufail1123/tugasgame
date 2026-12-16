@@ -1,46 +1,37 @@
-# Teman Sekolah - Belajar Perasaan & Antre Bersama Bima
+# Teman Sekolah – Petualangan Bima
 
-Aplikasi web edukasi interaktif berupa buku cerita sosial dan papan aktivitas digital untuk siswa kelas 2 Sekolah Dasar dengan Gangguan Spektrum Autisme (ASD) dan ADHD.
+Tagline: **"Belajar, Bermain, dan Mengenal Perasaan Bersama Bima!"**
 
-Materi pembelajaran mencakup mata pelajaran **PPKn** dan **Bahasa Indonesia** dengan tema **"Mengenal Perasaan dan Cara Antre di Kelas"**.
+Aplikasi game edukasi 2D interaktif bertema ruang kelas dan lingkungan sekolah yang ramah sensorik untuk siswa kelas 2 Sekolah Dasar dengan Gangguan Spektrum Autisme (ASD) dan ADHD. Materi mencakup mata pelajaran **PPKn** dan **Bahasa Indonesia**.
 
-## Fitur Utama
+## Konsep Game & Fitur Utama
 
-1. **Beranda Kelas (Dashboard)**
-   - Sapaan hangat, ilustrasi Bima di ruang kelas, peta kegiatan hari ini, dan pelacak progres bintang otomatis.
-2. **Buku Cerita Sosial Interaktif ("Bima Belajar Mengantre")**
-   - 3 slide cerita berurutan dengan ilustrasi karakter Bima yang konsisten, tombol navigasi besar, dan pemutar suara Bahasa Indonesia (`Text-to-Speech`).
-3. **Kartu Perasaan (Emotion Board)**
-   - 4 kartu emosi besar (`SENANG`, `MARAH`, `LELAH`, `BUTUH ISTIRAHAT`) serta tombol opsional `Aku Belum Tahu`, dilengkapi kalimat bantuan dan pembacaan suara.
-4. **Mini Game Urutan Antre**
-   - Permainan menyusun 3 langkah antre yang mendukung **Drag and Drop** serta tombol **panah atas/bawah** yang ramah tablet dan keyboard.
-5. **Rangkuman & Penghargaan**
-   - Menampilkan capaian kegiatan, total bintang, ringkasan materi, dan opsi mengulang belajar tanpa kompetisi atau hukuman.
-6. **Aksesibilitas Khusus ASD & ADHD**
-   - Text-to-Speech Bahasa Indonesia (`id-ID`) dengan kecepatan suara tenang dan tanpa putar otomatis.
-   - **Mode Fokus** untuk menyederhanakan layar ke satu aktivitas utama.
-   - Pengaturan ukuran teks (`Kecil`, `Sedang`, `Besar`), mode warna (`Pastel Lembut` dan `Kontras Tinggi`), pengurangan animasi, navigasi sederhana, serta tombol reset progres dengan konfirmasi.
-   - Penyimpanan progres dan preferensi lokal menggunakan `LocalStorage` (tanpa backend/database).
+1. **Peta Petualangan Sekolah 2D**
+   - Menggantikan tampilan dashboard konvensional menjadi peta sekolah dengan 5 lokasi interaktif: **Gerbang Sekolah**, **Ruang Cerita**, **Taman Perasaan**, **Area Antre**, dan **Ruang Penghargaan**.
+   - Papan misi harian dengan seluruh misi selalu terbuka tanpa paksaan urutan atau penguncian.
+2. **Sistem Karakter & Dialog Bima**
+   - Karakter 2D Bima yang konsisten dengan 6 ekspresi (`senang`, `bingung`, `berpikir`, `semangat`, `tenang`, `memberi apresiasi`) serta balon dialog singkat.
+3. **Misi 1: Petualangan di Perpustakaan (`InteractiveStory`)**
+   - Buku cerita sosial bergambar *"Bima Belajar Mengantre"* dengan 3 halaman, balon dialog Bima, penyimpanan posisi halaman, dan pembacaan suara.
+4. **Misi 2: Taman Perasaan (`EmotionGarden`)**
+   - Taman sekolah dengan 4 karakter ekspresif 2D (`Senang`, `Marah`, `Lelah`, `Butuh Istirahat`) serta pilihan non-menghakimi *"Aku belum tahu perasaanku."*
+5. **Misi 3: Tantangan Area Antre (`QueueMiniGame`)**
+   - Permainan menyusun 3 langkah antre yang mendukung **Drag and Drop** serta tombol **panah atas dan bawah** untuk tablet dan aksesibilitas motorik/keyboard, dilengkapi petunjuk lembut tanpa hukuman.
+6. **Ruang Penghargaan & Buku Koleksi Stiker (`StickerCollection`)**
+   - Koleksi **Bintang Pembaca Hebat**, **Stiker Mengenal Perasaan**, dan **Lencana Teman yang Sabar** tanpa leaderboard atau kompetisi.
+7. **Aksesibilitas Khusus ASD & ADHD**
+   - **Mode Fokus** untuk memperbesar fokus utama dan menyembunyikan dekorasi lain.
+   - **Kontrol Suara Global** (mute/unmute) + Web Speech API Bahasa Indonesia (`id-ID`) tanpa suara otomatis.
+   - Pengaturan ukuran teks (`Kecil`, `Sedang`, `Besar`), mode warna (`Pastel Lembut`, `Kontras Tinggi`), pengurangan animasi, dan tombol reset progres dengan konfirmasi di `LocalStorage`.
 
-## Teknologi yang Digunakan
-
-- Vue 3 (Composition API)
-- Vite
-- Tailwind CSS
-- Vue Router
-- Lucide Vue Next
-- Web Speech API & HTML5 Drag and Drop API
-
-## Cara Menjalankan di Lokal
-
-Pastikan Node.js dan npm sudah terpasang, lalu jalankan perintah berikut di direktori proyek:
+## Menjalankan Proyek
 
 ```bash
 npm install
 npm run dev
 ```
 
-Untuk membuat build produksi:
+Build produksi:
 
 ```bash
 npm run build

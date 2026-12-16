@@ -1,10 +1,13 @@
-import { onUnmounted, ref } from 'vue'
+import { computed, onUnmounted, ref } from 'vue'
+import { useGameProgress } from './useGameProgress'
 
 /**
  * Composable Text-to-Speech Bahasa Indonesia berbasis Web Speech API.
- * Tidak memutar suara otomatis saat halaman dibuka; hanya aktif setelah interaksi pengguna.
+ * Menghormati preferensi mute global dan tidak pernah memutar suara otomatis saat halaman dibuka.
  */
 export function useSpeech() {
+  const { appState } = useGameProgress()
+
   const isSupported =
     typeof window !== 'undefined' &&
     'speechSynthesis' in window &&
@@ -13,6 +16,8 @@ export function useSpeech() {
   const isSpeaking = ref(false)
   const lastSpokenText = ref('')
   const errorMessage = ref('')
+  const isMuted = computed(() => Boolean(appState.value.settings.soundMuted))
+
   let speakTimer = null
   let fallbackTimer = null
 
@@ -50,11 +55,25 @@ export function useSpeech() {
     isSpeaking.value = false
   }
 
+  function toggleMute() {
+    const nextMuted = !appState.value.settings.soundMuted
+    appState.value.settings.soundMuted = nextMuted
+    if (nextMuted) {
+      stop()
+    }
+  }
+
   function speak(text) {
     if (!text || typeof text !== 'string') return
     lastSpokenText.value = text
     errorMessage.value = ''
     clearTimers()
+
+    if (isMuted.value) {
+      stop()
+      errorMessage.value = 'Suara sedang dimatikan. Ketuk tombol Suara di atas untuk mengaktifkannya.'
+      return
+    }
 
     if (!isSupported) {
       errorMessage.value = 'Fitur suara tidak didukung di peramban ini.'
@@ -66,7 +85,6 @@ export function useSpeech() {
         const voices = window.speechSynthesis.getVoices()
         const utterance = new window.SpeechSynthesisUtterance(text)
         utterance.lang = 'id-ID'
-        // Kecepatan lebih lambat agar nyaman dipahami anak
         utterance.rate = 0.85
         utterance.pitch = 1.0
         utterance.volume = 0.9
@@ -100,14 +118,12 @@ export function useSpeech() {
 
         window.speechSynthesis.speak(utterance)
 
-        // Jika sistem/browser tidak punya voice TTS (umum di Linux tanpa speech-dispatcher),
-        // onstart tidak akan terpanggil; reset status agar tombol tidak tersangkut.
         fallbackTimer = setTimeout(() => {
           if (!started && !window.speechSynthesis.speaking) {
             isSpeaking.value = false
             if (voices.length === 0) {
               errorMessage.value =
-                'Suara tidak tersedia karena peramban/sistem belum memiliki engine suara (TTS).'
+                'Suara tidak tersedia karena peramban atau sistem belum memiliki engine suara.'
             }
           }
         }, 1200)
@@ -143,10 +159,12 @@ export function useSpeech() {
   return {
     isSupported,
     isSpeaking,
+    isMuted,
     lastSpokenText,
     errorMessage,
     speak,
     repeat,
-    stop
+    stop,
+    toggleMute
   }
 }

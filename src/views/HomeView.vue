@@ -1,7 +1,7 @@
 <template>
-  <HomeDashboard />
+  <SchoolWorldScene />
 </template>
 
 <script setup>
-import HomeDashboard from '@/components/dashboard/HomeDashboard.vue'
+import SchoolWorldScene from '@/components/game/SchoolWorldScene.vue'
 </script>

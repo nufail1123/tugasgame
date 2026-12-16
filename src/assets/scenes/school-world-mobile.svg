@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 560" width="420" height="560" fill="none">
+  <!-- Soft Sky & Rolling Hills -->
+  <rect width="420" height="560" fill="#DCEEF8" />
+  <rect y="145" width="420" height="415" fill="#CFE4C7" />
+  <path d="M0 154C80 128 160 136 240 150C310 162 365 130 420 148V190H0V154Z" fill="#DFECD8" />
+  <path d="M0 172C95 152 195 176 300 160C360 150 392 162 420 168V210H0V172Z" fill="#C6DCCB" />
+
+  <!-- Sun & Soft Clouds -->
+  <circle cx="364" cy="48" r="24" fill="#F3E7B2" stroke="#D9C57B" stroke-width="2.5" />
+  <path d="M242 52C242 44 249 38 257 38C261 30 270 26 280 28C290 30 298 38 299 48C307 49 312 55 312 63C312 71 305 77 297 77H256C248 77 242 70 242 62V52Z" fill="#FFFFFF" fill-opacity="0.92" />
+  <path d="M126 76C126 70 131 65 137 65C140 59 147 56 154 57C162 58 168 64 169 72C175 73 179 78 179 84C179 90 173 95 167 95H137C131 95 126 90 126 84V76Z" fill="#FFFFFF" fill-opacity="0.9" />
+
+  <!-- Schoolyard Fence -->
+  <g stroke="#B89B7D" stroke-width="2.2" fill="#EFE4D2">
+    <rect x="12" y="156" width="90" height="8" rx="3" />
+    <rect x="318" y="156" width="90" height="8" rx="3" />
+    <rect x="24" y="142" width="11" height="30" rx="3" />
+    <rect x="66" y="142" width="11" height="30" rx="3" />
+    <rect x="340" y="142" width="11" height="30" rx="3" />
+    <rect x="382" y="142" width="11" height="30" rx="3" />
+  </g>
+
+  <!-- Winding Footpaths connecting all 4 locations -->
+  <path
+    d="M210 198V320M105 290C140 290 170 320 210 320C255 320 280 290 320 290M210 320C205 390 165 445 110 495M210 320C240 375 275 405 310 430"
+    stroke="#D4C5AE"
+    stroke-width="46"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M210 198V320M105 290C140 290 170 320 210 320C255 320 280 290 320 290M210 320C205 390 165 445 110 495M210 320C240 375 275 405 310 430"
+    stroke="#F5EDE0"
+    stroke-width="38"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+
+  <!-- Central Courtyard Fountain -->
+  <ellipse cx="210" cy="320" rx="52" ry="26" fill="#E9DFCE" stroke="#D4C5AE" stroke-width="3" />
+  <ellipse cx="210" cy="318" rx="28" ry="14" fill="#BBD7EA" stroke="#354454" stroke-width="2" />
+  <rect x="204" y="298" width="12" height="16" rx="4" fill="#FFFFFF" stroke="#354454" stroke-width="2" />
+  <ellipse cx="210" cy="298" rx="11" ry="4.5" fill="#FFFFFF" stroke="#354454" stroke-width="2" />
+
+  <!-- 1. TOP: RUANG CERITA (Main School Library) -->
+  <g id="mobile-library">
+    <rect x="92" y="102" width="236" height="92" rx="10" fill="#FFFDF7" stroke="#354454" stroke-width="2.8" />
+    <path d="M80 108L114 72H306L340 108H80Z" fill="#F3D6C6" stroke="#354454" stroke-width="2.8" stroke-linejoin="round" />
+    <path d="M156 102L210 56L264 102V194H156V102Z" fill="#FFFFFF" stroke="#354454" stroke-width="2.8" stroke-linejoin="round" />
+    <path d="M148 105L210 50L272 105" stroke="#354454" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round" />
+    <circle cx="210" cy="88" r="16" fill="#BBD7EA" stroke="#354454" stroke-width="2.2" />
+    <path d="M190 194V154C190 142 199 134 210 134C221 134 230 142 230 154V194H190Z" fill="#BBD7EA" stroke="#354454" stroke-width="2.4" />
+    <rect x="110" y="126" width="32" height="32" rx="6" fill="#BBD7EA" stroke="#354454" stroke-width="2.2" />
+    <rect x="278" y="126" width="32" height="32" rx="6" fill="#BBD7EA" stroke="#354454" stroke-width="2.2" />
+  </g>
+
+  <!-- 2. MID LEFT: TAMAN PERASAAN -->
+  <g id="mobile-garden">
+    <ellipse cx="100" cy="296" rx="82" ry="44" fill="#B5D4BB" stroke="#8FB898" stroke-width="2.5" />
+    <rect x="34" y="238" width="14" height="42" rx="4" fill="#A68265" stroke="#354454" stroke-width="2.2" />
+    <circle cx="41" cy="218" r="26" fill="#A8CEB1" stroke="#354454" stroke-width="2.4" />
+    <rect x="64" y="238" width="76" height="54" rx="12" fill="#FFFDF7" stroke="#354454" stroke-width="2.6" />
+    <path d="M58 242L102 214L146 242H58Z" fill="#C6DCCB" stroke="#354454" stroke-width="2.6" stroke-linejoin="round" />
+    <circle cx="88" cy="265" r="11" fill="#F3E7B2" stroke="#354454" stroke-width="2" />
+    <circle cx="116" cy="265" r="11" fill="#F3D6C6" stroke="#354454" stroke-width="2" />
+    <circle cx="60" cy="312" r="7" fill="#F3E7B2" stroke="#354454" stroke-width="1.8" />
+    <circle cx="136" cy="316" r="7" fill="#DCD7EE" stroke="#354454" stroke-width="1.8" />
+  </g>
+
+  <!-- 3. MID RIGHT: AREA ANTRE (Wastafel) -->
+  <g id="mobile-queue">
+    <rect x="242" y="222" width="152" height="96" rx="14" fill="#FFFDF7" stroke="#354454" stroke-width="2.6" />
+    <path d="M236 226L250 198H386L400 226H236Z" fill="#BBD7EA" stroke="#354454" stroke-width="2.6" stroke-linejoin="round" />
+    <rect x="262" y="236" width="42" height="30" rx="6" fill="#E6F1F8" stroke="#354454" stroke-width="2" />
+    <rect x="330" y="236" width="42" height="30" rx="6" fill="#E6F1F8" stroke="#354454" stroke-width="2" />
+    <rect x="256" y="276" width="54" height="16" rx="5" fill="#FFFFFF" stroke="#354454" stroke-width="2.2" />
+    <rect x="324" y="276" width="54" height="16" rx="5" fill="#FFFFFF" stroke="#354454" stroke-width="2.2" />
+    <rect x="276" y="292" width="14" height="26" fill="#BBD7EA" stroke="#354454" stroke-width="2" />
+    <rect x="344" y="292" width="14" height="26" fill="#BBD7EA" stroke="#354454" stroke-width="2" />
+  </g>
+
+  <!-- 4. LOWER RIGHT: RUANG PENGHARGAAN -->
+  <g id="mobile-reward">
+    <rect x="240" y="408" width="146" height="90" rx="14" fill="#FFFDF7" stroke="#354454" stroke-width="2.8" />
+    <path d="M228 412L313 366L398 412H228Z" fill="#DCD7EE" stroke="#354454" stroke-width="2.8" stroke-linejoin="round" />
+    <circle cx="313" cy="452" r="26" fill="#F3E7B2" stroke="#354454" stroke-width="2.4" />
+    <path
+      d="M313 433L318 443L329 445L321 453L323 464L313 459L303 464L305 453L297 445L308 443L313 433Z"
+      fill="#FFFFFF"
+      stroke="#354454"
+      stroke-width="2"
+      stroke-linejoin="round"
+    />
+  </g>
+
+  <!-- Bushes -->
+  <circle cx="28" cy="390" r="22" fill="#A8CEB1" stroke="#354454" stroke-width="2.2" />
+  <circle cx="52" cy="492" r="20" fill="#B5D4BB" stroke="#354454" stroke-width="2.2" />
+  <circle cx="394" cy="512" r="20" fill="#B5D4BB" stroke="#354454" stroke-width="2.2" />
+</svg>

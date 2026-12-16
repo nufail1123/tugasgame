@@ -3,35 +3,37 @@
 @tailwind utilities;
 
 :root {
-  --color-bg: #F8F7F0;
-  --color-surface: #FFFFFF;
-  --color-primary: #A9C7DF;
-  --color-primary-strong: #2C5678;
-  --color-secondary: #C7DCCB;
-  --color-secondary-strong: #2C593B;
-  --color-accent: #F2D6B3;
-  --color-soft-yellow: #F5E9B8;
-  --color-soft-pink: #EBCFD0;
-  --color-text-primary: #354454;
-  --color-text-secondary: #526071;
-  --color-border: #718096;
-  --color-border-soft: #DCE3EA;
+  --color-bg: 248 245 235;
+  --color-surface: 255 255 255;
+  --color-primary: 187 215 234;
+  --color-primary-strong: 44 86 120;
+  --color-secondary: 198 220 203;
+  --color-secondary-strong: 44 89 59;
+  --color-accent: 243 214 198;
+  --color-soft-yellow: 243 231 178;
+  --color-soft-pink: 243 214 198;
+  --color-soft-lavender: 220 215 238;
+  --color-text-primary: 53 68 84;
+  --color-text-secondary: 82 96 113;
+  --color-border: 113 128 150;
+  --color-border-soft: 220 214 200;
 }
 
 html.theme-high-contrast {
-  --color-bg: #FFFDF5;
-  --color-surface: #FFFFFF;
-  --color-primary: #CCE2F4;
-  --color-primary-strong: #18426B;
-  --color-secondary: #C3E3CB;
-  --color-secondary-strong: #184A2C;
-  --color-accent: #F7D39C;
-  --color-soft-yellow: #FCE68A;
-  --color-soft-pink: #F5BEC1;
-  --color-text-primary: #141B24;
-  --color-text-secondary: #222C3A;
-  --color-border: #141B24;
-  --color-border-soft: #354454;
+  --color-bg: 255 253 245;
+  --color-surface: 255 255 255;
+  --color-primary: 204 226 244;
+  --color-primary-strong: 24 66 107;
+  --color-secondary: 195 227 203;
+  --color-secondary-strong: 24 74 44;
+  --color-accent: 247 211 156;
+  --color-soft-yellow: 252 230 138;
+  --color-soft-pink: 245 194 180;
+  --color-soft-lavender: 211 203 239;
+  --color-text-primary: 20 27 36;
+  --color-text-secondary: 34 44 58;
+  --color-border: 20 27 36;
+  --color-border-soft: 53 68 84;
 }
 
 html {
@@ -40,7 +42,7 @@ html {
 }
 
 html.text-scale-small {
-  font-size: 15px;
+  font-size: 16px;
 }
 
 html.text-scale-medium {
@@ -54,8 +56,8 @@ html.text-scale-large {
 body {
   margin: 0;
   font-family: 'Nunito', 'Quicksand', 'Segoe UI', system-ui, sans-serif;
-  background-color: var(--color-bg);
-  color: var(--color-text-primary);
+  background-color: rgb(var(--color-bg));
+  color: rgb(var(--color-text-primary));
   line-height: 1.6;
   overflow-x: hidden;
   -webkit-font-smoothing: antialiased;
@@ -82,7 +84,7 @@ label:has(> input[type='checkbox'], > input[type='radio']),
 
 /* Clear, high-contrast keyboard focus ring (R-32) */
 :focus-visible {
-  outline: 3px solid var(--color-text-primary);
+  outline: 3px solid rgb(var(--color-text-primary));
   outline-offset: 3px;
 }
 
@@ -92,16 +94,44 @@ label:has(> input[type='checkbox'], > input[type='radio']),
   top: -100px;
   left: 1rem;
   z-index: 100;
-  background-color: var(--color-text-primary);
+  background-color: rgb(var(--color-text-primary));
   color: #FFFFFF;
   padding: 0.75rem 1.25rem;
-  border-radius: 0.75rem;
+  border-radius: 0.875rem;
   font-weight: 700;
   text-decoration: none;
 }
 
 .skip-link:focus {
   top: 1rem;
+}
+
+/* Gentle game micro-interactions when motion is allowed */
+.game-pressable {
+  transition: transform 180ms ease, background-color 180ms ease, border-color 180ms ease;
+}
+
+.game-pressable:hover:not(:disabled) {
+  transform: scale(1.02);
+}
+
+.game-pressable:active:not(:disabled) {
+  transform: scale(0.98);
+}
+
+@keyframes gentleFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.game-fade-in {
+  animation: gentleFadeIn 260ms ease-out both;
 }
 
 /* Reduced motion enforcement */
@@ -114,6 +144,11 @@ html.reduced-motion *::after {
   scroll-behavior: auto !important;
 }
 
+html.reduced-motion .game-pressable:hover:not(:disabled),
+html.reduced-motion .game-pressable:active:not(:disabled) {
+  transform: none !important;
+}
+
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,
@@ -123,22 +158,32 @@ html.reduced-motion *::after {
     transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
   }
+
+  .game-pressable:hover:not(:disabled),
+  .game-pressable:active:not(:disabled) {
+    transform: none !important;
+  }
 }
 
-/* Classroom card helper */
+/* Cozy storybook card surface */
 .classroom-card {
-  background-color: var(--color-surface);
-  border: 2px solid var(--color-border-soft);
-  border-radius: 1rem;
+  background-color: rgb(var(--color-surface));
+  border: 2.5px solid rgb(var(--color-border-soft));
+  border-radius: 1.25rem;
 }
 
 html.theme-high-contrast .classroom-card {
-  border-width: 2.5px;
-  border-color: var(--color-border);
+  border-width: 3px;
+  border-color: rgb(var(--color-border));
 }
 
-/* Safe touch target minimum 44x44px */
+/* Safe touch target minimum 44x44px and generous 52px option for primary game actions */
 .touch-target {
   min-width: 44px;
   min-height: 44px;
+}
+
+.game-btn-lg {
+  min-width: 52px;
+  min-height: 52px;
 }
